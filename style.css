@@ -1,0 +1,126 @@
+:root {
+    --teal-500: hsl(179, 62%, 43%);
+    --green-400: hsl(71, 73%, 54%);
+
+    --teal-100: hsl(204, 43%, 93%);
+    --gray-500: hsl(218, 22%, 67%);
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.6rem;
+    width: 100%;
+    min-height: 100vh;
+    font-family: "Karla", sans-serif;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(202.5deg 44.44% 92.94%);
+}
+
+/* * {
+    border: 1px solid red;
+} */
+
+.container {
+    margin: 3rem;
+}
+
+.area {
+    padding: 2.5rem;
+}
+
+.area1 {
+    background-color: white;
+}
+
+.area1>h2 {
+    color: var(--teal-500);
+}
+
+.area1>p {
+    color: var(--gray-500);
+    line-height: 2.5rem;
+}
+
+.area1>.p1 {
+    color: var(--green-400);
+    font-weight: bold;
+}
+
+.area2 {
+    background-color: var(--teal-500);
+    color: white;
+}
+
+.price-wrap {
+    display: flex;
+    align-items: center;
+    gap: 2rem
+}
+
+.price {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.unit {
+    font-weight: 200;
+}
+
+.btn {
+    border: none;
+    color: white;
+    background-color: var(--green-400);
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: .5em;
+    font-weight: bold;
+}
+
+.btn:hover {
+    cursor: pointer;
+}
+
+.area3 {
+    background-color: hsl(179.06deg 100% 37.45%);
+    color: white;
+}
+
+.benefit {
+    list-style: none;
+    text-align: left;
+    padding: 0;
+    line-height: 2.2rem;
+}
+
+.benefit a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Styles for screens 768px wide and above */
+@media screen and (min-width: 480px) {
+    .container {
+        max-width: 70rem;
+    }
+    .bottom {
+        display: flex;
+        width: 100%;
+    }
+
+    .area2 {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .area3 {
+        flex: 1;
+    }
+}
